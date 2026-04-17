@@ -76,7 +76,7 @@ void handleContactsensor() {
   unsigned long actualMillis = millis();                // millis is a function that returns runtime in ms (max ~50 days)
   if (actualMillis - lastChange < 250) return;          // debounce contact state transitions (same as debouncing a pushbutton)
 
-  bool actualContactState = false  // digitalRead(CONTACT_PIN);   // read actual state of contactsensor
+  bool actualContactState = false;  // digitalRead(CONTACT_PIN);   // read actual state of contactsensor
 
   if (actualContactState != lastContactState) {         // if state has changed
     Serial.printf("[SINRIC] Contactsensor is %s now\r\n", actualContactState?"closed":"open");   // %s is a string placeholder, the ? is a c++ 'if ..else' construct
