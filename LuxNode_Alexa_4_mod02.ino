@@ -38,9 +38,9 @@
 #include <ESP8266WiFi.h>
 #include <ESP8266mDNS.h>
 #include <BH1750.h>
-#include <ESPAsyncWebServer.h>
 #include <SinricPro.h>
 #include <SinricProContactsensor.h>   // exposes illuminance capability
+#include <ESPAsyncWebServer.h>
 #include "web_page_alexa.h"
 
 // ─── CONFIG ──────────────────────────────────────────────────────────────────
